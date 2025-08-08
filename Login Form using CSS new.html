@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Landing Page</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    /* Navigation Bar */
+    nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: white;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        z-index: 1000;
+        display: flex;
+        align-items: center;
+        padding: 10px 20px;
+    }
+
+    nav img {
+        height: 40px;
+        margin-right: 15px;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        flex: 1;
+    }
+
+    nav ul li {
+        margin: 0 15px;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: #333;
+        font-weight: bold;
+        padding: 8px 12px;
+        transition: background 0.3s, color 0.3s;
+    }
+
+    nav ul li a:hover {
+        background: #f4f4f4;
+        border-radius: 5px;
+        color: #007BFF;
+    }
+
+    /* Full Page Background Image */
+    .bg {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: -1; /* Behind everything */
+    }
+
+    /* Landing Content */
+    .landing {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-top: 70px; /* to avoid navbar overlap */
+    }
+
+    /* Login Form */
+    .login-box {
+        background: rgba(255, 255, 255, 0.95);
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        width: 300px;
+        text-align: center;
+    }
+
+    .login-box h2 {
+        margin-bottom: 20px;
+        color: #007B7F;
+    }
+
+    .login-box input[type="text"],
+    .login-box input[type="password"] {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        transition: border 0.3s, box-shadow 0.3s;
+    }
+
+    .login-box input:focus {
+        border: 1px solid #007BFF;
+        box-shadow: 0 0 8px rgba(0,123,255,0.3);
+        outline: none;
+    }
+
+    .login-box label {
+        font-size: 14px;
+    }
+
+    .login-box button {
+        background: #FFC107;
+        border: none;
+        padding: 10px;
+        width: 100%;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background 0.3s;
+        font-weight: bold;
+    }
+
+    .login-box button:hover {
+        background: #e0a800;
+    }
+
+    .login-box .options {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 10px;
+        font-size: 14px;
+    }
+
+    .login-box .options a {
+        text-decoration: none;
+        color: #007BFF;
+    }
+
+    .login-box .options a:hover {
+        text-decoration: underline;
+    }
+</style>
+</head>
+<body>
+
+<!-- Background Image -->
+<img src="C:\Users\HP\Downloads\360_F_691051962_GFhQPOAXABmf7l706q89b2PFh6FnB1kI.jpg" alt="Background" class="bg">
+
+<!-- Navigation Bar -->
+<nav>
+    <img src=https://t4.ftcdn.net/jpg/06/91/05/19/360_F_691051962_GFhQPOAXABmf7l706q89b2PFh6FnB1kI.jpg alt="Logo">
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Career</a></li>
+        <li><a href="#">Contact Us</a></li>
+    </ul>
+</nav>
+
+<!-- Landing Section -->
+<div class="landing">
+    <div class="login-box">
+        <h2>WELCOME</h2>
+        <input type="text" placeholder="Username">
+        <input type="password" placeholder="Password">
+        <div class="options">
+            <label><input type="checkbox"> Remember</label>
+            <a href="#">Forgot Password?</a>
+        </div>
+        <button type="submit">SUBMIT</button>
+    </div>
+</div>
+
+</body>
+</html>
